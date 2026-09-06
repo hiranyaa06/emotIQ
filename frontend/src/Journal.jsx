@@ -8,6 +8,8 @@ import {
   serverTimestamp
 } from "firebase/firestore";
 
+const API_URL = "https://emotiq-backend.vercel.app";
+
 function Journal() {
   const [journalText, setJournalText] = useState("");
   const [analysis, setAnalysis] = useState(null);
@@ -30,7 +32,7 @@ function Journal() {
 
     try {
       const response = await fetch(
-        "http://localhost:8080/api/mood/analyze",
+        `${API_URL}/api/mood/analyze`,
         {
           method: "POST",
           headers: {
