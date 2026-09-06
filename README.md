@@ -55,4 +55,3 @@ Vercel for the current public demo deployment
 Google Cloud / Firebase services for the application infrastructure
 
 
-**Important:** I deliberately wrote **"current public demo uses Vercel"** rather than pretending it is Cloud Run. That's technically honest, and we can separately handle the Cloud Run requirement in the submission strategy. I am pushed to this circumstance because i, participation in the APAC ideathon, havent gotten any credits to activate my billing account to my registered mail id. 
