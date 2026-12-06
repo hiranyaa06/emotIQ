@@ -2,7 +2,7 @@
 
 emotIQ is a personal mood and journaling application that helps users understand patterns in how they are feeling over time.
 
-The basic idea is simple: a user writes a journal entry, Gemini analyzes the entry and extracts the overall mood, emotions, themes, and a short insight. The analysis is then stored in the user's own Firestore account and used to build a mood dashboard.
+The basic idea is :  user writes a journal entry, Gemini analyzes the entry and extracts the overall mood, emotions, themes, and a short insight. The analysis is then stored in the user's own Firestore account and used to build a mood dashboard.
 
 I built emotIQ as a way to combine journaling, AI-based text analysis, and a simple visual dashboard into one application.
 
